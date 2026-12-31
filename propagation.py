@@ -72,4 +72,4 @@ for epoch in range(epochs):
     predictions = np.argmax(a2_test, axis=0)
     accuracy = np.mean(predictions == y_test) * 100
 
-    print(f"Epoch {epoch + 1}/{epochs} | Độ chính xác trên tập Test: {accuracy:.2f}%")
+    print(f"Epoch {epoch + 1}/{epochs} | Accuracy on the Test set: {accuracy:.2f}%")
