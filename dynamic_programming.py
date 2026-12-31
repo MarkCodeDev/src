@@ -11,15 +11,15 @@ def optimizing_plan(N,M,c,h,P,D):
 
     return products,np.sum(daily_interest)
 
-N=int(input("Nhap so ngay: "))
+N=int(input("Enter number of days: "))
 for i in range(1,N):
-    P=int(input(f"Nhap gia ban ngay {i}: "))
-    D=int(input(f"Nhap nhu cau ngay {i}: "))
-M=int(input("Cong suat toi da moi ngay: "))
-c=int(input("Chi phi san xuat: "))
-h=int(input("Phi luu kho: "))
+    P=int(input(f"Enter selling price for day {i}: "))
+    D=int(input(f"Enter demand for day {i}: "))
+M=int(input("Enter maximum daily capacity: "))
+c=int(input("Enter production cost: "))
+h=int(input("Enter storage cost: "))
 
 product,sum_interest=optimizing_plan(N,M,c,h,P,D)
 
-print("Luong san xuat tung ngay: ",product)
-print("Tong loi nhuan: ",sum_interest)
+print("Daily product quantity: ",product)
+print("Total profit: ",sum_interest)
