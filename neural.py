@@ -41,8 +41,8 @@ model.fit(X_train, y_train, epochs=999, batch_size=len(X_train), verbose=0)
 
 _, acc_train = model.evaluate(X_train, y_train, verbose=0)
 _, acc_test = model.evaluate(X_test, y_test, verbose=0)
-print(f"\nĐộ chính xác train: {acc_train * 100:.1f}%")
-print(f"Độ chính xác test : {acc_test * 100:.1f}%")
+print(f"\nTrain accuracy: {acc_train * 100:.1f}%")
+print(f"Test accuracy : {acc_test * 100:.1f}%")
 
 p = float(model.predict(np.array([[0.5, 0.25]], dtype="float32"), verbose=0)[0, 0])
-print(f"\nĐiểm mới [0.5, 0.25] -> xác suất lớp 1 = {p:.3f} -> lớp {int(p >= 0.5)}")
+print(f"\nNewpoint [0.5, 0.25] -> class 1 probability = {p:.3f} -> lớp {int(p >= 0.5)}")
