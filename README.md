@@ -12,10 +12,10 @@ A collection of Python practice scripts covering dynamic programming and neural 
 ## Requirements
 
 - Python 3.x
-- Packages required by the scripts you run (for example, `numpy` and `torch`):
+- Required packages (`numpy`, `torch`, `tensorflow`, `scikit-learn`):
 
 ```bash
-pip install numpy torch
+pip install numpy torch tensorflow scikit-learn
 ```
 
 ## Usage
